@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="docs/app-icon.png" width="96" height="96" alt="PDF 모아" />
-  <h1>PDF 모아</h1>
+  <img src="docs/app-icon.png" width="96" height="96" alt="PDF 모아모아" />
+  <h1>PDF 모아모아</h1>
   <p><b>논문 PDF를 모아 읽고, 표시와 메모를 한곳에서 다시 찾는 앱</b></p>
 
   <p>
