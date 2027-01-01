@@ -16,8 +16,4 @@
   <p>
     <sub><a href="https://github.com/gotgam100/PDFmoa-releases/releases">모든 버전 보기</a></sub>
   </p>
-
-  <p>
-    <sub>첫 버전을 준비하고 있습니다. 올라오기 전에는 내려받기 단추가 열리지 않습니다.</sub>
-  </p>
 </div>
