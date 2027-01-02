@@ -4,7 +4,7 @@
   <p><b>논문 PDF를 모아 읽고, 표시와 메모를 한곳에서 다시 찾는 앱</b></p>
 
   <p>
-    <a href="https://github.com/gotgam100/PDFmoa-releases/releases/latest/download/PDFmoa.dmg">
+    <a href="https://github.com/gotgam100/PDFmoa-releases/releases/download/v0.1.2/PDFmoa_0.1.2.dmg">
       <img src="docs/download-badge.svg" height="28" alt="최신 버전 내려받기 (.dmg)">
     </a>
   </p>
